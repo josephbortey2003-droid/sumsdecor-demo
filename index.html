@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>SUM's Event &amp; Decor | Event planning, decoration &amp; rentals in Louisville, KY</title>
+<meta name="description" content="SUM's Event &amp; Decor LLC, 4113 Bardstown Rd, Louisville KY. Boutique event planning, decoration and rentals for weddings, traditional ceremonies and celebrations. Free consultations. Call (502) 956-4014.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Mulish:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
+<style>
+/* SUM's Event & Decor (Louisville). Brand = THEIR logo: gold serif capitals in a thin gold frame on white -> ivory + gold,
+   Cinzel (logo-like caps) + Mulish. Voice = THEIR old site (2022 Wayback): "Get ready to fall in love with your event",
+   "boutique style of event planning", "free consultation", 3 services (planning / decoration / rentals).
+   Layout from vibe-coding-playbook "Niche patterns: Event rentals & décor": portfolio by event type (Archive), rentals with
+   add-to-quote list (Bright / Something Vintage), consultation booking, how it works, testimonials, visit block.
+   Unique look: arched photo frames + thin gold rules (wedding stationery feel). */
+:root {
+  --ivory: #fbf8f2; --paper: #fff; --cream: #f3ece0; --ink: #2a2520; --mute: #6b6257; --line: #e7dece;
+  --gold: #b8955a; --gold-d: #8c6a32; --gold-l: #e6d3a8;
+  --display: "Cinzel", "Times New Roman", serif; --body: "Mulish", "Segoe UI", system-ui, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+html, body { overflow-x: clip; }
+body { margin: 0; background: var(--ivory); color: var(--ink); font: 400 17.5px/1.7 var(--body); }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+section[id] { scroll-margin-top: 86px; }
+.wrap { max-width: 1200px; margin: 0 auto; padding-left: max(20px, env(safe-area-inset-left, 0px)); padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--display); font-weight: 500; margin: 0; line-height: 1.15; letter-spacing: .02em; }
+.eyebrow { display: inline-flex; align-items: center; gap: 12px; font: 700 12.5px/1 var(--body); letter-spacing: .24em; text-transform: uppercase; color: var(--gold-d); margin-bottom: 16px; }
+.eyebrow::before { content: ""; width: 34px; height: 1px; background: var(--gold); }
+.demo { background: var(--ink); color: #e9e1d2; font-size: 13px; text-align: center; padding: 7px 12px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; font: 700 15.5px/1 var(--body); letter-spacing: .04em; padding: 17px 26px; border-radius: 0; border: 1px solid var(--gold-d); background: var(--gold-d); color: #fff; text-decoration: none; cursor: pointer; transition: background .2s, color .2s; }
+.btn:hover { background: #6f5223; }
+.btn.line { background: transparent; color: var(--gold-d); }
+.btn.line:hover { background: var(--cream); }
+.btn svg { width: 18px; height: 18px; flex: none; }
+
+header.top { position: sticky; top: 0; z-index: 40; background: rgba(251,248,242,.97); border-bottom: 1px solid var(--line); }
+header.top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 8px; }
+.logo img { height: 60px; width: auto; }
+.top nav { display: flex; align-items: center; gap: 24px; font: 600 14.5px/1 var(--body); letter-spacing: .06em; text-transform: uppercase; }
+.top nav a { text-decoration: none; color: var(--ink); }
+.top nav a:hover { color: var(--gold-d); }
+.right { display: flex; align-items: center; gap: 10px; flex: none; }
+.qb { display: inline-flex; align-items: center; gap: 8px; padding: 11px 13px; border: 1px solid var(--line); background: var(--paper); cursor: pointer; font: 700 14px/1 var(--body); color: var(--ink); }
+.qb svg { width: 18px; height: 18px; }
+.qb .n { min-width: 22px; height: 22px; border-radius: 11px; background: var(--gold-d); color: #fff; font-size: 12px; display: inline-grid; place-items: center; padding: 0 6px; }
+.ham { display: none; width: 44px; height: 44px; border: 1px solid var(--line); background: var(--paper); cursor: pointer; align-items: center; justify-content: center; }
+.ham i { display: grid; gap: 4px; } .ham i b { display: block; width: 18px; height: 2px; background: var(--ink); }
+.drop { display: none; position: fixed; left: 0; right: 0; z-index: 45; background: var(--paper); border-bottom: 2px solid var(--gold); box-shadow: 0 20px 40px rgba(42,37,32,.15); }
+.drop.open { display: block; }
+.drop a { display: block; padding: 16px 22px; font: 500 21px/1 var(--display); text-decoration: none; border-top: 1px solid var(--line); }
+.scrim { display: none; position: fixed; inset: 0; z-index: 35; background: rgba(42,37,32,.35); }
+.scrim.open { display: block; }
+
+.hero .wrap { display: grid; grid-template-columns: 1.05fr .95fr; gap: 56px; align-items: center; padding-block: 56px 72px; }
+.hero h1 { font-size: clamp(38px, 4.6vw, 62px); }
+.hero h1 span { color: var(--gold-d); }
+.hero p { font-size: 19px; color: var(--mute); margin: 22px 0 30px; max-width: 44ch; }
+.ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+.facts { display: flex; flex-wrap: wrap; gap: 10px 28px; margin-top: 30px; padding-top: 22px; border-top: 1px solid var(--line); font-size: 15px; color: var(--mute); }
+.facts b { color: var(--ink); }
+.frame { position: relative; max-width: 470px; justify-self: end; width: 100%; }
+.arch { border-radius: 240px 240px 0 0; overflow: hidden; aspect-ratio: 1100 / 1430; outline: 1px solid var(--gold); outline-offset: 10px; }
+.arch img { width: 100%; height: 100%; object-fit: cover; }
+.inset { position: absolute; left: -48px; bottom: 36px; width: 42%; border-radius: 50%; overflow: hidden; border: 6px solid var(--ivory); box-shadow: 0 18px 40px rgba(42,37,32,.2); }
+
+section { padding-block: clamp(64px, 8vw, 104px); }
+.sh { text-align: center; max-width: 720px; margin: 0 auto 40px; }
+.sh .eyebrow { justify-content: center; }
+.sh .eyebrow::after { content: ""; width: 34px; height: 1px; background: var(--gold); }
+.sh h2 { font-size: clamp(32px, 3.8vw, 48px); }
+.sh p { color: var(--mute); margin: 14px auto 0; font-size: 18px; }
+
+.svcs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border: 1px solid var(--line); background: var(--paper); }
+.svc { padding: 34px 30px; border-left: 1px solid var(--line); min-width: 0; }
+.svc:first-child { border-left: 0; }
+.svc .no { font: 500 34px/1 var(--display); color: var(--gold); }
+.svc h3 { font-size: 22px; margin: 14px 0 10px; }
+.svc p { margin: 0; color: var(--mute); font-size: 16.5px; }
+
+.gallery { background: var(--paper); border-block: 1px solid var(--line); }
+.filters { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
+.filters button { font: 700 13.5px/1 var(--body); letter-spacing: .08em; text-transform: uppercase; padding: 12px 16px; border: 1px solid var(--line); background: var(--ivory); color: var(--ink); cursor: pointer; }
+.filters button[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+.grid { columns: 4 240px; column-gap: 12px; }
+.lk { break-inside: avoid; margin: 0 0 12px; position: relative; overflow: hidden; background: var(--cream); }
+.lk[hidden] { display: none; }
+.lk button { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+.lk img { width: 100%; height: auto; transition: transform .6s; }
+.lk:hover img { transform: scale(1.03); }
+.lk span { position: absolute; left: 0; right: 0; bottom: 0; padding: 26px 12px 10px; color: #fff; font: 600 14px/1.3 var(--body); background: linear-gradient(transparent, rgba(42,37,32,.75)); pointer-events: none; }
+
+.lb { position: fixed; inset: 0; z-index: 60; background: rgba(28,24,20,.9); display: grid; place-items: center; padding: 16px; }
+.lb[hidden] { display: none; }
+.lbin { position: relative; width: 100%; max-width: 540px; }
+.lbin img { width: 100%; max-height: 74vh; object-fit: contain; background: #000; }
+.lbx { position: absolute; top: -14px; right: -6px; width: 44px; height: 44px; border-radius: 50%; border: 0; background: #fff; font: 700 26px/1 var(--body); cursor: pointer; z-index: 1; }
+.lbbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 12px; color: #fff; flex-wrap: wrap; }
+.lbbar b { font: 500 20px/1.2 var(--display); }
+
+.trad .wrap { display: grid; grid-template-columns: .9fr 1.1fr; gap: 56px; align-items: center; }
+.trad .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.trad .pair img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+.trad .pair img:first-child { border-radius: 200px 200px 0 0; }
+.trad h2 { font-size: clamp(30px, 3.6vw, 44px); margin-bottom: 16px; }
+.trad p { color: var(--mute); margin: 0 0 14px; }
+
+.rent { background: var(--cream); }
+.rgrid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.rc { background: var(--paper); border: 1px solid var(--line); display: flex; flex-direction: column; min-width: 0; }
+.rc img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.rc .in { padding: 16px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.rc h3 { font-size: 17px; }
+.rc p { margin: 0; color: var(--mute); font-size: 14.5px; line-height: 1.5; }
+.rc .pr { font: 700 13px/1 var(--body); letter-spacing: .06em; text-transform: uppercase; color: var(--gold-d); margin-top: 4px; }
+.rc .add { margin-top: auto; height: 44px; border: 1px solid var(--gold-d); background: transparent; color: var(--gold-d); font: 700 14px/1 var(--body); cursor: pointer; }
+.rc .add.on { background: var(--gold-d); color: #fff; }
+.note { text-align: center; color: var(--mute); margin: 22px 0 0; font-size: 15.5px; }
+
+.steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; counter-reset: s; }
+.step { text-align: center; padding: 10px 16px; min-width: 0; }
+.step::before { counter-increment: s; content: counter(s); display: grid; place-items: center; width: 54px; height: 54px; margin: 0 auto 16px; border: 1px solid var(--gold); border-radius: 50%; font: 500 22px/1 var(--display); color: var(--gold-d); }
+.step h3 { font-size: 21px; margin-bottom: 8px; }
+.step p { margin: 0; color: var(--mute); }
+
+.words { background: var(--ink); color: #efe7d8; }
+.words .sh h2 { color: #fff; } .words .eyebrow { color: var(--gold-l); }
+.quotes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.quotes figure { margin: 0; padding: 28px; border: 1px solid rgba(230,211,168,.3); min-width: 0; }
+.quotes p { margin: 0 0 16px; font: italic 400 17px/1.7 var(--body); }
+.quotes p::before { content: "“"; display: block; font: 500 54px/.6 var(--display); color: var(--gold); margin-bottom: 14px; }
+.quotes cite { font: 700 13px/1 var(--body); font-style: normal; letter-spacing: .12em; text-transform: uppercase; color: var(--gold-l); }
+
+.visit .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; }
+.visit h2 { font-size: clamp(30px, 3.6vw, 44px); margin-bottom: 16px; }
+.visit dl { display: grid; grid-template-columns: auto 1fr; gap: 10px 20px; margin: 20px 0 26px; }
+.visit dt { font: 700 12.5px/1.6 var(--body); letter-spacing: .14em; text-transform: uppercase; color: var(--gold-d); }
+.visit dd { margin: 0; }
+.visit dd a { white-space: nowrap; }
+.map { aspect-ratio: 4 / 3; border: 1px solid var(--line); background: var(--cream); }
+.map iframe { width: 100%; height: 100%; border: 0; display: block; }
+
+.drawer { position: fixed; top: 0; right: 0; bottom: 0; width: min(460px, 100%); z-index: 70; background: var(--ivory); box-shadow: -20px 0 50px rgba(0,0,0,.2); transform: translateX(105%); visibility: hidden; transition: transform .3s ease; display: flex; flex-direction: column; }
+.drawer.open { transform: none; visibility: visible; }
+.dh { display: flex; justify-content: space-between; align-items: center; padding: 18px 20px; border-bottom: 1px solid var(--gold); }
+.dh b { font: 500 21px/1 var(--display); }
+.dh button { width: 40px; height: 40px; border: 1px solid var(--line); background: var(--paper); font: 700 22px/1 var(--body); cursor: pointer; }
+.db { padding: 18px 20px; overflow: auto; flex: 1; }
+.ql { list-style: none; padding: 0; margin: 0 0 18px; }
+.ql li { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 9px 0; border-bottom: 1px dashed var(--line); font-size: 15.5px; }
+.ql li.empty { color: var(--mute); border: 0; }
+.ql .x { border: 0; background: none; color: var(--mute); font-size: 18px; cursor: pointer; }
+.f { display: grid; gap: 6px; font: 700 12px/1 var(--body); letter-spacing: .12em; text-transform: uppercase; color: var(--mute); margin-bottom: 13px; min-width: 0; }
+.f input, .f select, .f textarea { font: 400 16.5px/1.4 var(--body); letter-spacing: 0; text-transform: none; padding: 12px; border: 1px solid #d9cdb8; background: var(--paper); color: var(--ink); width: 100%; border-radius: 0; }
+.f textarea { min-height: 70px; resize: vertical; }
+.two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 10px; }
+.chk { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 14px; }
+.chk label { display: flex; align-items: center; gap: 8px; padding: 9px 12px; border: 1px solid var(--line); background: var(--paper); font-size: 15px; cursor: pointer; }
+.chk input { accent-color: var(--gold-d); width: 17px; height: 17px; }
+.err { display: none; color: #a03a2a; font-weight: 700; font-size: 15px; margin: 0 0 10px; }
+.err.show { display: block; }
+
+footer { background: var(--paper); border-top: 1px solid var(--line); padding-block: 40px 110px; text-align: center; color: var(--mute); font-size: 15px; }
+footer img { height: 70px; width: auto; margin: 0 auto 12px; }
+footer a { color: var(--ink); white-space: nowrap; }
+.bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; display: none; gap: 8px; background: var(--paper); border-top: 1px solid var(--gold); padding: 10px max(12px, env(safe-area-inset-left, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)); }
+.bar a, .bar button { flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px; font: 700 15.5px/1 var(--body); padding: 15px 10px; text-decoration: none; cursor: pointer; }
+.bar .c { border: 1px solid var(--gold-d); color: var(--gold-d); background: transparent; }
+.bar .q { border: 1px solid var(--gold-d); background: var(--gold-d); color: #fff; }
+.rv { opacity: 0; transform: translateY(14px); transition: opacity .7s ease, transform .7s ease; }
+.rv.in { opacity: 1; transform: none; }
+
+@media (max-width: 1040px) {
+  .top nav { gap: 16px; font-size: 13.5px; }
+  .rgrid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 860px) {
+  .top nav { display: none; } .ham { display: inline-flex; }
+  .hero .wrap, .trad .wrap, .visit .wrap { grid-template-columns: minmax(0, 1fr); gap: 44px; }
+  .frame { justify-self: center; max-width: 400px; }
+  .svcs { grid-template-columns: minmax(0, 1fr); } .svc { border-left: 0; border-top: 1px solid var(--line); } .svc:first-child { border-top: 0; }
+  .rgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .steps, .quotes { grid-template-columns: minmax(0, 1fr); }
+  .bar { display: flex; }
+}
+@media (max-width: 640px) {
+  .logo img { height: 48px; }
+  .qb .lbl { display: none; }
+  .hero h1 { font-size: 34px; } .hero p { font-size: 17px; }
+  .ctas .btn { flex: 1 1 100%; }
+  .inset { left: -8px; width: 38%; }
+  .grid { columns: 2 140px; column-gap: 8px; } .lk { margin-bottom: 8px; }
+  .filters { flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; margin-inline: -20px; padding-inline: 20px; scrollbar-width: none; }
+  .filters button { flex: none; }
+  .rgrid { gap: 10px; } .rc .in { padding: 12px; } .rc h3 { font-size: 15px; }
+  .two { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .visit dl { grid-template-columns: minmax(0, 1fr); gap: 2px 0; } .visit dd { margin-bottom: 10px; }
+  .visit dd a[href^="mailto"] { white-space: normal; overflow-wrap: anywhere; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } .rv { opacity: 1; transform: none; } html { scroll-behavior: auto; } }
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="bag" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M5 8h14l-1.2 12H6.2zM9 8V6a3 3 0 016 0v2"/></symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.2-.4.7-1.3a.5.5 0 000-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.1 5.1 0 001.1 2.7 11.7 11.7 0 004.5 4c1.7.7 2.3.7 3.1.6a2.7 2.7 0 001.8-1.3 2.2 2.2 0 00.2-1.3c-.1-.1-.3-.2-.5-.3z"/></symbol>
+</defs></svg>
+
+<div class="demo">Demo website made for SUM's Event &amp; Decor LLC. Rental items and prices to be confirmed by you.</div>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top" aria-label="SUM's Event and Decor home"><img src="img/logo.webp" alt="SUM's Event &amp; Decor LLC" width="370" height="231"></a>
+  <nav aria-label="Primary"><a href="#services">Services</a><a href="#gallery">Our events</a><a href="#rentals">Rentals</a><a href="#visit">Contact</a></nav>
+  <div class="right">
+    <button class="qb" type="button" data-open aria-label="Open your enquiry list"><svg aria-hidden="true"><use href="#bag"/></svg><span class="lbl">Enquiry</span><span class="n" data-count>0</span></button>
+    <button class="ham" type="button" id="ham" aria-label="Menu" aria-expanded="false" aria-controls="drop"><i><b></b><b></b><b></b></i></button>
+  </div>
+</div></header>
+<div class="scrim" id="scrim"></div>
+<nav class="drop" id="drop" aria-label="Menu"><a href="#services">Services</a><a href="#gallery">Our events</a><a href="#traditional">Traditional ceremonies</a><a href="#rentals">Rentals</a><a href="#visit">Contact</a></nav>
+
+<div class="hero" id="top"><div class="wrap">
+  <div>
+    <span class="eyebrow rv">Event planning · decoration · rentals</span>
+    <h1 class="rv">Get ready to fall in love with <span>your event.</span></h1>
+    <p class="rv">Boutique event planning and décor in Louisville. Weddings, traditional ceremonies and celebrations, designed and set up by Tchope and her team, from the first idea to the last candle.</p>
+    <div class="ctas rv"><button class="btn" type="button" data-open><svg aria-hidden="true"><use href="#wa"/></svg>Book a free consultation</button><a class="btn line" href="#gallery">See our events</a></div>
+    <div class="facts rv"><span><b>★ 5.0</b> on Google</span><span><b>Free</b> consultations</span><span>Bardstown Rd, <b>Louisville</b></span></div>
+  </div>
+  <div class="frame rv" aria-hidden="true"><div class="arch"><img src="img/hero-a.webp" alt="" width="1100" height="1430"></div><img class="inset" src="img/hero-b.webp" alt="" width="700" height="700"></div>
+</div></div>
+
+<section id="services" style="padding-top:20px"><div class="wrap">
+  <div class="sh rv"><span class="eyebrow">What we do</span><h2>We take the stress out of your event</h2></div>
+  <div class="svcs rv">
+    <div class="svc"><div class="no">I</div><h3>Event planning</h3><p>Tell us about your occasion and we guide you every step of the way, planning, designing and running the day so you can enjoy it.</p></div>
+    <div class="svc"><div class="no">II</div><h3>Event decoration</h3><p>Backdrops, flower walls, draping, table linens, charger plates and centrepieces, styled to your colours.</p></div>
+    <div class="svc"><div class="no">III</div><h3>Event rentals</h3><p>Luxury linens, centrepieces, dishes, flatware and cake stands for your next event, kept in excellent condition and professionally packed.</p></div>
+  </div>
+</div></section>
+
+<section class="gallery" id="gallery"><div class="wrap">
+  <div class="sh rv"><span class="eyebrow">Our events</span><h2>Real events we've designed</h2><p>Tap a photo to see it closer, then add it to your enquiry so we know the look you love.</p></div>
+  <div class="filters" role="group" aria-label="Filter events"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="weddings" aria-pressed="false">Weddings</button><button type="button" data-f="traditional" aria-pressed="false">Traditional</button><button type="button" data-f="tables" aria-pressed="false">Tables &amp; centrepieces</button><button type="button" data-f="backdrops" aria-pressed="false">Backdrops &amp; thrones</button><button type="button" data-f="celebrations" aria-pressed="false">Celebrations</button></div>
+  <div class="grid" id="grid"><figure class="lk rv" data-id="p006" data-c="weddings" data-cap="Monogram dance floor"><button type="button" aria-label="View Monogram dance floor"><img src="img/t/p006.webp" alt="Monogram dance floor by SUM's Event &amp; Decor" loading="lazy"></button><span>Monogram dance floor</span></figure><figure class="lk rv" data-id="p010" data-c="weddings" data-cap="Long banquet tables"><button type="button" aria-label="View Long banquet tables"><img src="img/t/p010.webp" alt="Long banquet tables by SUM's Event &amp; Decor" loading="lazy"></button><span>Long banquet tables</span></figure><figure class="lk rv" data-id="p012" data-c="weddings" data-cap="Monogram &amp; backdrop"><button type="button" aria-label="View Monogram &amp; backdrop"><img src="img/t/p012.webp" alt="Monogram &amp; backdrop by SUM's Event &amp; Decor" loading="lazy"></button><span>Monogram &amp; backdrop</span></figure><figure class="lk rv" data-id="p013" data-c="weddings" data-cap="Flower wall arch"><button type="button" aria-label="View Flower wall arch"><img src="img/t/p013.webp" alt="Flower wall arch by SUM's Event &amp; Decor" loading="lazy"></button><span>Flower wall arch</span></figure><figure class="lk rv" data-id="p015" data-c="weddings" data-cap="Round tables, gold chairs"><button type="button" aria-label="View Round tables, gold chairs"><img src="img/t/p015.webp" alt="Round tables, gold chairs by SUM's Event &amp; Decor" loading="lazy"></button><span>Round tables, gold chairs</span></figure><figure class="lk rv" data-id="p027" data-c="weddings" data-cap="Copper &amp; gold table"><button type="button" aria-label="View Copper &amp; gold table"><img src="img/t/p027.webp" alt="Copper &amp; gold table by SUM's Event &amp; Decor" loading="lazy"></button><span>Copper &amp; gold table</span></figure><figure class="lk rv" data-id="p038" data-c="weddings" data-cap="Emerald &amp; gold setting"><button type="button" aria-label="View Emerald &amp; gold setting"><img src="img/t/p038.webp" alt="Emerald &amp; gold setting by SUM's Event &amp; Decor" loading="lazy"></button><span>Emerald &amp; gold setting</span></figure><figure class="lk rv" data-id="p048" data-c="weddings" data-cap="First dance"><button type="button" aria-label="View First dance"><img src="img/t/p048.webp" alt="First dance by SUM's Event &amp; Decor" loading="lazy"></button><span>First dance</span></figure><figure class="lk rv" data-id="p004" data-c="traditional" data-cap="Traditional entrance"><button type="button" aria-label="View Traditional entrance"><img src="img/t/p004.webp" alt="Traditional entrance by SUM's Event &amp; Decor" loading="lazy"></button><span>Traditional entrance</span></figure><figure class="lk rv" data-id="p029" data-c="traditional" data-cap="Couple&#x27;s seat"><button type="button" aria-label="View Couple&#x27;s seat"><img src="img/t/p029.webp" alt="Couple&#x27;s seat by SUM's Event &amp; Decor" loading="lazy"></button><span>Couple&#x27;s seat</span></figure><figure class="lk rv" data-id="p031" data-c="traditional" data-cap="Royal welcome"><button type="button" aria-label="View Royal welcome"><img src="img/t/p031.webp" alt="Royal welcome by SUM's Event &amp; Decor" loading="lazy"></button><span>Royal welcome</span></figure><figure class="lk rv" data-id="p035" data-c="traditional" data-cap="Ceremony moment"><button type="button" aria-label="View Ceremony moment"><img src="img/t/p035.webp" alt="Ceremony moment by SUM's Event &amp; Decor" loading="lazy"></button><span>Ceremony moment</span></figure><figure class="lk rv" data-id="p036" data-c="traditional" data-cap="Traditional attire"><button type="button" aria-label="View Traditional attire"><img src="img/t/p036.webp" alt="Traditional attire by SUM's Event &amp; Decor" loading="lazy"></button><span>Traditional attire</span></figure><figure class="lk rv" data-id="p043" data-c="traditional" data-cap="Cultural celebration"><button type="button" aria-label="View Cultural celebration"><img src="img/t/p043.webp" alt="Cultural celebration by SUM's Event &amp; Decor" loading="lazy"></button><span>Cultural celebration</span></figure><figure class="lk rv" data-id="p045" data-c="traditional" data-cap="Royal couple"><button type="button" aria-label="View Royal couple"><img src="img/t/p045.webp" alt="Royal couple by SUM's Event &amp; Decor" loading="lazy"></button><span>Royal couple</span></figure><figure class="lk rv" data-id="p000" data-c="tables" data-cap="Gold charger setting"><button type="button" aria-label="View Gold charger setting"><img src="img/t/p000.webp" alt="Gold charger setting by SUM's Event &amp; Decor" loading="lazy"></button><span>Gold charger setting</span></figure><figure class="lk rv" data-id="p024" data-c="tables" data-cap="Sequin &amp; blush tables"><button type="button" aria-label="View Sequin &amp; blush tables"><img src="img/t/p024.webp" alt="Sequin &amp; blush tables by SUM's Event &amp; Decor" loading="lazy"></button><span>Sequin &amp; blush tables</span></figure><figure class="lk rv" data-id="p025" data-c="tables" data-cap="Blush place setting"><button type="button" aria-label="View Blush place setting"><img src="img/t/p025.webp" alt="Blush place setting by SUM's Event &amp; Decor" loading="lazy"></button><span>Blush place setting</span></figure><figure class="lk rv" data-id="p047" data-c="tables" data-cap="Gold &amp; ivory tables"><button type="button" aria-label="View Gold &amp; ivory tables"><img src="img/t/p047.webp" alt="Gold &amp; ivory tables by SUM's Event &amp; Decor" loading="lazy"></button><span>Gold &amp; ivory tables</span></figure><figure class="lk rv" data-id="p055" data-c="tables" data-cap="Emerald napkins"><button type="button" aria-label="View Emerald napkins"><img src="img/t/p055.webp" alt="Emerald napkins by SUM's Event &amp; Decor" loading="lazy"></button><span>Emerald napkins</span></figure><figure class="lk rv" data-id="p059" data-c="tables" data-cap="Red rose table"><button type="button" aria-label="View Red rose table"><img src="img/t/p059.webp" alt="Red rose table by SUM's Event &amp; Decor" loading="lazy"></button><span>Red rose table</span></figure><figure class="lk rv" data-id="p063" data-c="tables" data-cap="Purple centrepieces"><button type="button" aria-label="View Purple centrepieces"><img src="img/t/p063.webp" alt="Purple centrepieces by SUM's Event &amp; Decor" loading="lazy"></button><span>Purple centrepieces</span></figure><figure class="lk rv" data-id="p064" data-c="tables" data-cap="Tall purple florals"><button type="button" aria-label="View Tall purple florals"><img src="img/t/p064.webp" alt="Tall purple florals by SUM's Event &amp; Decor" loading="lazy"></button><span>Tall purple florals</span></figure><figure class="lk rv" data-id="p067" data-c="tables" data-cap="Floating candles"><button type="button" aria-label="View Floating candles"><img src="img/t/p067.webp" alt="Floating candles by SUM's Event &amp; Decor" loading="lazy"></button><span>Floating candles</span></figure><figure class="lk rv" data-id="p068" data-c="tables" data-cap="Silver &amp; white"><button type="button" aria-label="View Silver &amp; white"><img src="img/t/p068.webp" alt="Silver &amp; white by SUM's Event &amp; Decor" loading="lazy"></button><span>Silver &amp; white</span></figure><figure class="lk rv" data-id="p070" data-c="tables" data-cap="Blush &amp; gold"><button type="button" aria-label="View Blush &amp; gold"><img src="img/t/p070.webp" alt="Blush &amp; gold by SUM's Event &amp; Decor" loading="lazy"></button><span>Blush &amp; gold</span></figure><figure class="lk rv" data-id="p071" data-c="tables" data-cap="Ivory florals"><button type="button" aria-label="View Ivory florals"><img src="img/t/p071.webp" alt="Ivory florals by SUM's Event &amp; Decor" loading="lazy"></button><span>Ivory florals</span></figure><figure class="lk rv" data-id="p014" data-c="backdrops" data-cap="Pampas lounge seat"><button type="button" aria-label="View Pampas lounge seat"><img src="img/t/p014.webp" alt="Pampas lounge seat by SUM's Event &amp; Decor" loading="lazy"></button><span>Pampas lounge seat</span></figure><figure class="lk rv" data-id="p030" data-c="backdrops" data-cap="Throne &amp; florals"><button type="button" aria-label="View Throne &amp; florals"><img src="img/t/p030.webp" alt="Throne &amp; florals by SUM's Event &amp; Decor" loading="lazy"></button><span>Throne &amp; florals</span></figure><figure class="lk rv" data-id="p052" data-c="backdrops" data-cap="Candles &amp; roses"><button type="button" aria-label="View Candles &amp; roses"><img src="img/t/p052.webp" alt="Candles &amp; roses by SUM's Event &amp; Decor" loading="lazy"></button><span>Candles &amp; roses</span></figure><figure class="lk rv" data-id="p053" data-c="backdrops" data-cap="Throne backdrop"><button type="button" aria-label="View Throne backdrop"><img src="img/t/p053.webp" alt="Throne backdrop by SUM's Event &amp; Decor" loading="lazy"></button><span>Throne backdrop</span></figure><figure class="lk rv" data-id="p058" data-c="backdrops" data-cap="Head table"><button type="button" aria-label="View Head table"><img src="img/t/p058.webp" alt="Head table by SUM's Event &amp; Decor" loading="lazy"></button><span>Head table</span></figure><figure class="lk rv" data-id="p061" data-c="backdrops" data-cap="White florals"><button type="button" aria-label="View White florals"><img src="img/t/p061.webp" alt="White florals by SUM's Event &amp; Decor" loading="lazy"></button><span>White florals</span></figure><figure class="lk rv" data-id="p050" data-c="celebrations" data-cap="Baby shower table"><button type="button" aria-label="View Baby shower table"><img src="img/t/p050.webp" alt="Baby shower table by SUM's Event &amp; Decor" loading="lazy"></button><span>Baby shower table</span></figure><figure class="lk rv" data-id="p051" data-c="celebrations" data-cap="First birthday treats"><button type="button" aria-label="View First birthday treats"><img src="img/t/p051.webp" alt="First birthday treats by SUM's Event &amp; Decor" loading="lazy"></button><span>First birthday treats</span></figure><figure class="lk rv" data-id="p023" data-c="celebrations" data-cap="Neon name sign"><button type="button" aria-label="View Neon name sign"><img src="img/t/p023.webp" alt="Neon name sign by SUM's Event &amp; Decor" loading="lazy"></button><span>Neon name sign</span></figure><figure class="lk rv" data-id="p062" data-c="celebrations" data-cap="Sequin linen"><button type="button" aria-label="View Sequin linen"><img src="img/t/p062.webp" alt="Sequin linen by SUM's Event &amp; Decor" loading="lazy"></button><span>Sequin linen</span></figure></div>
+</div></section>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Event photo" hidden><div class="lbin"><button type="button" class="lbx" id="lbx" aria-label="Close">×</button><img id="lbimg" alt=""><div class="lbbar"><b id="lbcap"></b><button type="button" class="btn" id="lbadd">Add to my enquiry</button></div></div></div>
+
+<section class="trad" id="traditional"><div class="wrap">
+  <div class="pair rv" aria-hidden="true"><img src="img/f/p029.webp" alt="" loading="lazy"><img src="img/f/p043.webp" alt="" loading="lazy"></div>
+  <div class="rv">
+    <span class="eyebrow">Traditional &amp; cultural ceremonies</span>
+    <h2>Your culture, honoured in every detail</h2>
+    <p>Many of the families we work with celebrate traditional weddings and engagements alongside, or instead of, a white wedding. We design those days with the same care: royal seating for the couple, the colours and fabrics that matter to your family, and an entrance worth remembering.</p>
+    <p>Tell us your traditions at your free consultation and we'll plan the décor around them.</p>
+    <button class="btn line" type="button" data-open data-type="Traditional ceremony">Plan a traditional ceremony</button>
+  </div>
+</div></section>
+
+<section class="rent" id="rentals"><div class="wrap">
+  <div class="sh rv"><span class="eyebrow">Event rentals</span><h2>Rent the pieces, create the look</h2><p>Add what you need to your enquiry list. We'll confirm availability and send your quote.</p></div>
+  <div class="rgrid" id="rgrid"></div>
+  <p class="note rv">Prices depend on quantity, date and setup. Don't see something? Ask at your consultation.</p>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <div class="sh rv"><span class="eyebrow">How it works</span><h2>From first idea to the big day</h2></div>
+  <div class="steps">
+    <div class="step rv"><h3>Free consultation</h3><p>Tell us your date, guest count and the look you love. Consultations are free.</p></div>
+    <div class="step rv"><h3>Design &amp; quote</h3><p>We put together your colours, décor and rentals, with a clear quote.</p></div>
+    <div class="step rv"><h3>We bring it to life</h3><p>Our team designs, creates and sets up your event so you can simply arrive and enjoy it.</p></div>
+  </div>
+</div></section>
+
+<section class="words"><div class="wrap">
+  <div class="sh rv"><span class="eyebrow">Kind words</span><h2>From our clients</h2></div>
+  <div class="quotes">
+    <figure class="rv"><p>Working with SUM's was an absolute pleasure! The team is so nice, helpful, and creative, not to mention reasonably priced!</p><cite>Nadine U.</cite></figure>
+    <figure class="rv"><p>Working with Tchope was a joy, as she is well organized, thorough, and above board honest and fair. The pieces we rented were in excellent condition.</p><cite>Lisa M.</cite></figure>
+    <figure class="rv"><p>Best event decorator in the city!!!</p><cite>Google review ★★★★★</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="rv">
+    <span class="eyebrow">Visit or call</span>
+    <h2>Let's talk about your event</h2>
+    <p style="color:var(--mute);margin:0">Consultations are free of charge. Send us your date and we'll get back to you.</p>
+    <dl>
+      <dt>Studio</dt><dd>4113 Bardstown Rd, Suite 101A<br>Louisville, KY 40218</dd>
+      <dt>Hours</dt><dd>Mon – Sat, 9am – 6pm</dd>
+      <dt>Call</dt><dd><a href="tel:+15029564014">(502) 956-4014</a></dd>
+      <dt>Email</dt><dd><a href="mailto:sumsdecor@gmail.com">sumsdecor@gmail.com</a></dd>
+      <dt>Instagram</dt><dd>@sumsdecor</dd>
+    </dl>
+    <div class="ctas"><button class="btn" type="button" data-open><svg aria-hidden="true"><use href="#wa"/></svg>Book a free consultation</button><a class="btn line" href="tel:+15029564014">Call us</a></div>
+  </div>
+  <div class="map rv"><iframe title="Map: SUM's Event &amp; Decor, 4113 Bardstown Rd, Louisville" src="https://www.google.com/maps?q=4113+Bardstown+Rd+%23101a,+Louisville,+KY+40218&z=15&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+</div></section>
+
+<footer><img src="img/logo.webp" alt="SUM's Event &amp; Decor LLC" width="370" height="231" loading="lazy">4113 Bardstown Rd, Suite 101A, Louisville, KY · <a href="tel:+15029564014">(502) 956-4014</a> · <a href="mailto:sumsdecor@gmail.com">sumsdecor@gmail.com</a></footer>
+<div class="bar"><a class="c" href="tel:+15029564014">Call</a><button class="q" type="button" data-open><span>Enquiry (<span data-count>0</span>)</span></button></div>
+
+<aside class="drawer" id="drawer" aria-label="Your enquiry">
+  <div class="dh"><b>Your enquiry</b><button type="button" id="dclose" aria-label="Close enquiry">×</button></div>
+  <div class="db">
+    <ul class="ql" id="ql"></ul>
+    <form id="qf" novalidate>
+      <div class="f">I'd like help with</div>
+      <div class="chk"><label><input type="checkbox" name="svc" value="Planning" checked>Planning</label><label><input type="checkbox" name="svc" value="Decoration" checked>Decoration</label><label><input type="checkbox" name="svc" value="Rentals">Rentals</label></div>
+      <div class="two">
+        <label class="f">Event<select name="type"><option>Wedding</option><option>Traditional ceremony</option><option>Engagement</option><option>Birthday</option><option>Baby shower</option><option>Anniversary</option><option>Corporate event</option><option>Other</option></select></label>
+        <label class="f">Date<input type="date" name="date"></label>
+      </div>
+      <div class="two">
+        <label class="f">Guests<input type="number" name="guests" min="1" inputmode="numeric" placeholder="e.g. 150"></label>
+        <label class="f">Venue<input name="venue" placeholder="Venue or area"></label>
+      </div>
+      <label class="f">Your name<input name="name" autocomplete="name"></label>
+      <label class="f">Colours or ideas (optional)<textarea name="note" placeholder="e.g. gold and blush, flower wall, royal seating for the couple"></textarea></label>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn" type="submit" style="width:100%"><svg aria-hidden="true"><use href="#wa"/></svg>Send on WhatsApp</button>
+      <p style="font-size:14px;color:var(--mute);margin:12px 0 0;text-align:center">Prefer email? <a href="mailto:sumsdecor@gmail.com">sumsdecor@gmail.com</a></p>
+    </form>
+  </div>
+</aside>
+
+<script>
+(() => {
+  const WA = '15029564014';
+  const RENT = [
+    ['linens', 'Luxury table linens', 'Satin, sequin and solid tablecloths and runners', 'p024'],
+    ['chargers', 'Charger plates & dishes', 'Gold, silver and beaded chargers with dinnerware', 'p025'],
+    ['flatware', 'Flatware', 'Gold and silver cutlery sets', 'p000'],
+    ['centrepieces', 'Centrepieces', 'Tall florals, candles and gold stands', 'p064'],
+    ['backdrops', 'Backdrops & flower walls', 'Draping, flower walls and arches', 'p053'],
+    ['seating', 'Thrones & lounge seating', 'Royal seating for the couple or celebrant', 'p030'],
+    ['cakestands', 'Cake stands & dessert tables', 'Stands and displays for cakes and treats', 'p051'],
+    ['signs', 'Neon signs & monograms', 'Name signs and dance-floor monograms', 'p023']
+  ];
+  const $ = id => document.getElementById(id);
+  const picked = new Map(); let lookPick = null;
+  $('rgrid').innerHTML = RENT.map(([k, n, d, img]) => '<article class="rc rv"><img src="img/t/' + img + '.webp" alt="' + n + '" loading="lazy"><div class="in"><h3>' + n + '</h3><p>' + d + '</p><div class="pr">Price on request</div><button type="button" class="add" data-k="' + k + '" data-n="' + n + '">Add to enquiry</button></div></article>').join('');
+  const render = () => {
+    const items = [...picked.values()];
+    document.querySelectorAll('[data-count]').forEach(e => e.textContent = items.length + (lookPick ? 1 : 0));
+    const li = items.map(n => '<li><span>' + n + '</span><button type="button" class="x" data-rm="' + n + '" aria-label="Remove ' + n + '">×</button></li>');
+    if (lookPick) li.unshift('<li><span>Look: ' + lookPick.cap + '</span><button type="button" class="x" data-rmlook aria-label="Remove look">×</button></li>');
+    $('ql').innerHTML = li.length ? li.join('') : '<li class="empty">Add rentals or a look you love, or just send your details below.</li>';
+    document.querySelectorAll('.rc .add').forEach(b => { const on = picked.has(b.dataset.k); b.classList.toggle('on', on); b.textContent = on ? 'Added ✓' : 'Add to enquiry'; });
+    if (items.length) document.querySelector('#qf input[value=Rentals]').checked = true;
+  };
+  $('rgrid').addEventListener('click', e => { const b = e.target.closest('.add'); if (!b) return; picked.has(b.dataset.k) ? picked.delete(b.dataset.k) : picked.set(b.dataset.k, b.dataset.n); render(); });
+  $('ql').addEventListener('click', e => { const b = e.target.closest('[data-rm]'); if (b) { for (const [k, v] of picked) if (v === b.dataset.rm) picked.delete(k); render(); } if (e.target.closest('[data-rmlook]')) { lookPick = null; render(); } });
+  // gallery filter + lightbox
+  document.querySelectorAll('.filters button').forEach(b => b.onclick = () => { document.querySelectorAll('.filters button').forEach(x => x.setAttribute('aria-pressed', x === b)); document.querySelectorAll('.lk').forEach(l => l.hidden = b.dataset.f !== 'all' && l.dataset.c !== b.dataset.f); });
+  const lb = $('lb'); let cur = null;
+  document.querySelectorAll('.lk button').forEach(b => b.onclick = () => { cur = b.closest('.lk'); $('lbimg').src = 'img/f/' + cur.dataset.id + '.webp'; $('lbimg').alt = cur.dataset.cap; $('lbcap').textContent = cur.dataset.cap; lb.hidden = false; $('lbadd').focus(); });
+  const closeLb = () => { lb.hidden = true; };
+  $('lbx').onclick = closeLb; lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+  $('lbadd').onclick = () => { lookPick = { id: cur.dataset.id, cap: cur.dataset.cap }; if (cur.dataset.c === 'traditional') $('qf').type.value = 'Traditional ceremony'; render(); closeLb(); openQ(); };
+  // drawer
+  const dr = $('drawer');
+  const openQ = () => { dr.classList.add('open'); setTimeout(() => $('dclose').focus(), 50); };
+  const closeQ = () => dr.classList.remove('open');
+  document.querySelectorAll('[data-open]').forEach(b => b.addEventListener('click', () => { if (b.dataset.type) $('qf').type.value = b.dataset.type; openQ(); }));
+  $('dclose').onclick = closeQ;
+  const f = $('qf'); f.date.min = new Date().toISOString().slice(0, 10);
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    const err = $('err');
+    if (!f.name.value.trim()) { err.textContent = 'Please add your name.'; err.classList.add('show'); f.name.focus(); return; }
+    err.classList.remove('show');
+    const svcs = [...f.querySelectorAll('input[name=svc]:checked')].map(i => i.value);
+    let m = "Hi SUM's Event & Decor! I'd like to book a free consultation.\n\nEvent: " + f.type.value;
+    if (f.date.value) m += '\nDate: ' + new Date(f.date.value + 'T00:00').toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
+    if (f.guests.value) m += '\nGuests: ' + f.guests.value;
+    if (f.venue.value.trim()) m += '\nVenue: ' + f.venue.value.trim();
+    if (svcs.length) m += '\nHelp with: ' + svcs.join(', ');
+    if (lookPick) m += '\nA look I love: ' + lookPick.cap + ' ' + new URL('img/f/' + lookPick.id + '.webp', location.href).href;
+    if (picked.size) m += '\nRentals: ' + [...picked.values()].join(', ');
+    if (f.note.value.trim()) m += '\nIdeas: ' + f.note.value.trim();
+    m += '\n\nName: ' + f.name.value.trim();
+    window.open('https://wa.me/' + WA + '?text=' + encodeURIComponent(m), '_blank', 'noopener');
+  });
+  render();
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .06 }) : null;
+  document.querySelectorAll('.rv').forEach(el => io ? io.observe(el) : el.classList.add('in'));
+  const ham = $('ham'), drop = $('drop'), scrim = $('scrim'), head = document.querySelector('header.top');
+  const shut = () => { drop.classList.remove('open'); scrim.classList.remove('open'); ham.setAttribute('aria-expanded', 'false'); };
+  ham.onclick = () => { const o = !drop.classList.contains('open'); drop.style.top = head.getBoundingClientRect().bottom + 'px'; drop.classList.toggle('open', o); scrim.classList.toggle('open', o); ham.setAttribute('aria-expanded', o); };
+  scrim.onclick = shut; drop.querySelectorAll('a').forEach(a => a.onclick = shut);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') { shut(); closeQ(); closeLb(); } });
+})();
+</script>
+
+<!-- jb-credit -->
+<div class="jb-credit" style="all:revert;display:block;margin:0;padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px));background:#111;color:#cfcfcf;font:500 13px/1.5 system-ui,-apple-system,Segoe UI,Arial,sans-serif;text-align:center;position:relative;z-index:1">Website designed by <b style="color:#fff;white-space:nowrap">Joseph Bortey</b> · <a href="tel:+233265768743" style="color:#fff;text-decoration:underline;white-space:nowrap">026 576 8743</a></div>
+<style>@media (max-width:760px){.jb-credit{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}}</style>
+<img src="https://hits.sh/josephbortey2003-droid.github.io/sumsdecor-demo.svg" alt="" width="1" height="1" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none" referrerpolicy="no-referrer" loading="eager">
+</body>
+</html>
